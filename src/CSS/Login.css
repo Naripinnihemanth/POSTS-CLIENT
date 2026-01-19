@@ -1,0 +1,102 @@
+.container {
+  color: black;
+  border: 1px solid;
+  width: 350px;
+  height: 450px;
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-shadow: 0px 0px 20px gray;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+.navigations {
+  width: 100%;
+  height: 10%;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.signup {
+  width: 100px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid;
+  font-size: 0.9rem;
+}
+.form {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+}
+.input {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid;
+  padding: 10px;
+  outline: 0px;
+  box-shadow: 0px 0px 5px gray;
+  font-size: 1rem;
+  background: transparent;
+}
+.submit-btn {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid;
+}
+.froget {
+  position: absolute;
+  bottom: 20px;
+}
+.social-media {
+  width: 100%;
+  height: 20%;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  border-radius: 10px;
+  background: rgba(212, 207, 207, 0);
+  box-shadow: 3px 3px 10px gray, inset 4px 4px 10px white,
+    inset -4px -4px 7px black;
+}
+.login-potect {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--glass-effect);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+}
+.login-potect p {
+  text-align: center;
+  font-size: 0.8rem;
+}
+.comp-login {
+  width: 150px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  background: transparent;
+  overflow: hidden;
+  border: 1px solid var(--bg);
+  box-shadow: 0px 0px 10px var(--bg);
+}
+.comp-login button {
+  background: var(--btn);
+  backdrop-filter: blur(8px);
+}

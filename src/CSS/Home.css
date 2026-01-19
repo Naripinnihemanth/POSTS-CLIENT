@@ -1,0 +1,35 @@
+.home {
+  width: 100vw;
+  min-height: 100vh;
+  max-height: 100vh;
+  position: relative;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  grid-template-rows: 60px 1fr 1fr;
+  grid-template-areas:
+    "nav nav"
+    "profile posts"
+    "suggetions posts";
+  background: radial-gradient(
+    circle at top left,
+    var(--btn) 30%,
+    var(--bg) 60% 100%
+  );
+  color: var(--primary-text);
+  font-family: var(--font);
+  padding: 0px 30px;
+  gap: 10px;
+  overflow: hidden;
+}
+.nav {
+  grid-area: nav;
+}
+.profile {
+  grid-area: profile;
+}
+.suggestions {
+  grid-area: suggetions;
+}
+.posts {
+  grid-area: posts;
+}

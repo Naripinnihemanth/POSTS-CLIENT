@@ -1,0 +1,62 @@
+.profile-component {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  border-radius: 20px;
+  background: var(--glass-effect);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--bg);
+}
+.profile-component .profile-img {
+  object-fit: contain;
+  object-position: center;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-component .profile-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.profile-component .profile-text p {
+  font-size: 0.8rem;
+}
+.profile-component .profile-text h3 {
+  font-size: 1.2rem;
+}
+.profile-component .view-profile {
+  width: 100px;
+  height: 30px;
+  border: 1px solid var(--bg);
+  box-shadow: 0px 0px 10px var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--btn);
+  color: var(--bg);
+  border-radius: 15px;
+  font-size: 0.7rem;
+}
+
+.profile-component .profile-out {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 1.7rem;
+  padding: 5px;
+  border: 1px solid var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--glass-effect);
+  backdrop-filter: blur(8px);
+}
